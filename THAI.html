@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Seal_of_the_Office_of_the_Prime_Minister_of_Thailand.webp">
+    <title>Royal Thai Government | Roblox RP</title>
+    <style>
+        :root {
+            --thai-blue: #002366;
+            --thai-gold: #c5a059;
+            --bg-gray: #f4f4f4;
+            --footer-beige: #e1ddd3;
+        }
+
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #fff; scroll-behavior: smooth; }
+
+        /* Header & Nav */
+        header { border-bottom: 1px solid #ddd; padding: 10px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: white; z-index: 1000; }
+        .logo-area { display: flex; align-items: center; }
+        .logo-area img { height: 50px; margin-right: 15px; }
+        .logo-text h1 { margin: 0; font-size: 1.1rem; color: var(--thai-blue); }
+        
+        .nav-container { display: flex; align-items: center; }
+        nav a { text-decoration: none; color: #333; margin: 0 15px; font-weight: bold; cursor: pointer; font-size: 0.9rem; }
+        nav a:hover { color: var(--thai-blue); }
+
+        /* Language Switcher Style */
+        .lang-switch {
+            display: flex;
+            background: var(--thai-blue);
+            border-radius: 20px;
+            padding: 2px;
+            margin-left: 20px;
+        }
+        .lang-btn {
+            padding: 5px 12px;
+            border-radius: 18px;
+            border: none;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            font-size: 0.8rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .lang-btn.active {
+            background: white;
+            color: var(--thai-blue);
+        }
+
+        /* Hero Section */
+        .hero { text-align: center; padding: 80px 20px; background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('https://via.placeholder.com/1200x400'); background-size: cover; }
+        .hero h2 { color: var(--thai-blue); font-size: 2.5rem; margin: 5px 0; }
+        .hero hr { width: 100px; border: 2px solid var(--thai-blue); margin: 20px auto; }
+        .hero p { max-width: 800px; margin: 20px auto; line-height: 1.6; color: #444; }
+
+        /* Content Sections */
+        section { padding: 60px 10%; }
+        .section-title { text-align: center; color: var(--thai-blue); margin-bottom: 40px; }
+        
+        .about-content { display: flex; gap: 40px; align-items: center; }
+        .about-text { flex: 1; line-height: 1.8; }
+
+        .contact-container { background: var(--bg-gray); padding: 30px; border-radius: 8px; max-width: 600px; margin: 0 auto; text-align: center; }
+        
+        /* Roblox Buttons */
+        .roblox-links { margin-top: 20px; text-align: center; }
+        .roblox-btn { display: inline-block; background: #00b06f; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 5px; transition: 0.3s; }
+        .roblox-btn:hover { opacity: 0.8; }
+
+        /* Footer */
+        footer { background: var(--footer-beige); padding: 40px 10%; margin-top: 50px; }
+        .footer-bottom { border-top: 1px solid #ccc; padding-top: 20px; display: flex; justify-content: space-between; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <img src="Seal_of_the_Office_of_the_Prime_Minister_of_Thailand.webp" alt="Seal">
+            <div class="logo-text">
+                <h1 id="header-title">ROYAL THAI GOVERNMENT</h1>
+                <p id="header-sub" style="margin:0; font-size: 0.8rem;">OFFICIAL ROLEPLAY HUB</p>
+            </div>
+        </div>
+        <div class="nav-container">
+            <nav>
+                <a onclick="showSection('home')" id="nav-home">หน้าแรก</a>
+                <a onclick="showSection('about')" id="nav-about">เกี่ยวกับรัฐบาล</a>
+                <a onclick="showSection('contact')" id="nav-contact">ติดต่อเรา</a>
+            </nav>
+            <div class="lang-switch">
+                <button class="lang-btn active" id="btn-th" onclick="setLanguage('th')">TH</button>
+                <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <div id="home">
+        <section class="hero">
+            <h2 id="hero-th">รัฐบาลไทย</h2>
+            <h2 id="hero-en">ROYAL THAI GOVERNMENT</h2>
+            <hr>
+            <p id="hero-desc">ยินดีต้อนรับสู่ประตูสู่โลกดิจิทัลของชุมชน Royal Thai Government Roblox Roleplay ที่นี่เรานำวัฒนธรรมและการปกครองที่รุ่งเรืองของประเทศไทยมาสู่โลกเสมือนจริง ร่วมสัมผัสประสบการณ์การวางแผนทางการเมือง การบังคับใช้กฎหมาย และการบริการสาธารณะในสภาพแวดล้อมที่สมจริง</p>
+            <div class="roblox-links">
+                <a href="https://www.roblox.com/communities/15589524/Roblox-Thailand-Event#!/about" class="roblox-btn" id="btn-group">Join Group Roblox Thailand Event</a>
+                <a href="https://www.roblox.com/communities/13661569/KoT-The-Kingdom-of-Thailand" class="roblox-btn" id="btn-group">Join Group [KoT] The Kingdom of Thailand</a>
+                <a href="https://www.roblox.com/share?code=b5bea10ceb818044b725dfc6fd3ebe49&type=ExperienceDetails&stamp=1777391479853" class="roblox-btn" style="background: #232527;" id="btn-game">Play Game Government</a>
+            </div>
+        </section>
+    </div>
+
+    <div id="about" style="display:none;">
+        <section>
+            <h2 class="section-title" id="about-title">เกี่ยวกับภารกิจของเรา</h2>
+            <div class="about-content">
+                <div class="about-text" id="about-body">
+                    <p>ก่อตั้งขึ้นในปี 2026 <strong>Royal Thai Government Roleplay</strong> มุ่งมั่นที่จะจำลองกระบวนการนิติบัญญัติและบริหารของประเทศไทยบนแพลตฟอร์ม Roblox อย่างสมจริง</p>
+                    <p>เราบริหารจัดการหน่วยงานต่างๆ ตั้งแต่สำนักงานตำรวจแห่งชาติไปจนถึงสำนักเลขาธิการนายกรัฐมนตรี เพื่อรักษาความสงบเรียบร้อยและกฎหมายให้แก่พลเมืองทุกคนในแผนที่เสมือนจริงของเรา</p>
+                </div>
+                <img src="Seal_of_the_Office_of_the_Prime_Minister_of_Thailand.webp" alt="RP Scene" style="border-radius: 8px; width: 300px;">
+            </div>
+        </section>
+    </div>
+
+    <div id="contact" style="display:none;">
+        <section>
+            <h2 class="section-title" id="contact-title">ติดต่อสำนักเลขาธิการ</h2>
+            <div class="contact-container">
+                <p id="contact-desc">สำหรับการติดต่อสอบถาม ร้องเรียน หรือขอเป็นพันธมิตร โปรดติดต่อผ่านช่องทางดิสคอร์ด</p>
+                <div style="background: white; padding: 20px; border-radius: 5px; border: 1px solid #ddd;">
+                     <p><strong>Contact Discord Prime Minister:</strong></p>
+                     <p style="font-size: 1.2rem; color: var(--thai-blue);">saransak_l</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-info">
+            <h3 id="footer-dept">สำนักเลขาธิการนายกรัฐมนตรี</h3>
+            <p id="footer-addr">ทำเนียบรัฐบาล 1 ถนนนครปฐม เขตดุสิต กรุงเทพฯ 10300 (โลกเสมือน)</p>
+        </div>
+        <div class="footer-bottom">
+            <p id="footer-copy">Copyright © 2026 The Secretariat of the Prime Minister. This is a Roblox Roleplay Site.</p>
+            <p>WEBSITE POLICY | COOKIE POLICY</p>
+        </div>
+    </footer>
+
+    <script>
+        // ข้อมูลภาษา
+        const langData = {
+            th: {
+                navHome: "หน้าแรก",
+                navAbout: "เกี่ยวกับรัฐบาล",
+                navContact: "ติดต่อเรา",
+                headerSub: "ศูนย์กลางโรลเพลย์อย่างเป็นทางการ",
+                heroDesc: "ยินดีต้อนรับสู่ประตูสู่โลกดิจิทัลของชุมชน Royal Thai Government Roblox Roleplay ที่นี่เรานำวัฒนธรรมและการปกครองที่รุ่งเรืองของประเทศไทยมาสู่โลกเสมือนจริง ร่วมสัมผัสประสบการณ์การวางแผนทางการเมือง การบังคับใช้กฎหมาย และการบริการสาธารณะในสภาพแวดล้อมที่สมจริง",
+                aboutTitle: "เกี่ยวกับภารกิจของเรา",
+                aboutBody: "<p>ก่อตั้งขึ้นในปี 2026 <strong>Royal Thai Government Roleplay</strong> มุ่งมั่นที่จะจำลองกระบวนการนิติบัญญัติและบริหารของประเทศไทยบนแพลตฟอร์ม Roblox อย่างสมจริง</p><p>เราบริหารจัดการหน่วยงานต่างๆ ตั้งแต่สำนักงานตำรวจแห่งชาติไปจนถึงสำนักเลขาธิการนายกรัฐมนตรี เพื่อรักษาความสงบเรียบร้อยและกฎหมายให้แก่พลเมืองทุกคนในแผนที่เสมือนจริงของเรา</p>",
+                contactTitle: "ติดต่อสำนักเลขาธิการ",
+                contactDesc: "สำหรับการติดต่อสอบถาม ร้องเรียน หรือขอเป็นพันธมิตร โปรดติดต่อผ่านช่องทางดิสคอร์ด",
+                footerDept: "สำนักเลขาธิการนายกรัฐมนตรี",
+                footerAddr: "ทำเนียบรัฐบาล 1 ถนนนครปฐม เขตดุสิต กรุงเทพฯ 10300 (โลกเสมือน)"
+            },
+            en: {
+                navHome: "Home",
+                navAbout: "About Us",
+                navContact: "Contact Us",
+                headerSub: "OFFICIAL ROLEPLAY HUB",
+                heroDesc: "Welcome to the digital gateway of the Royal Thai Government Roblox Roleplay community. Here, we bring the rich culture and governance of Thailand to life in a virtual world. Join us to experience political strategy and public service.",
+                aboutTitle: "About Our Mission",
+                aboutBody: "<p>Established in 2026, <strong>Royal Thai Government Roleplay</strong> is dedicated to providing a realistic simulation of Thailand's legislative processes within Roblox.</p><p>We manage departments from the Royal Thai Police to the Secretariat of the Prime Minister, ensuring law and order for all citizens.</p>",
+                contactTitle: "Contact Secretariat",
+                contactDesc: "For appeals, partnership requests, or inquiries, please contact us via Discord.",
+                footerDept: "The Secretariat of the Prime Minister",
+                footerAddr: "Government House 1, Dusit, Bangkok 10300 (Virtual)"
+            }
+        };
+
+        function setLanguage(lang) {
+            // Update Active Button
+            document.getElementById('btn-th').classList.toggle('active', lang === 'th');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+
+            // Update Text
+            document.getElementById('nav-home').innerText = langData[lang].navHome;
+            document.getElementById('nav-about').innerText = langData[lang].navAbout;
+            document.getElementById('nav-contact').innerText = langData[lang].navContact;
+            document.getElementById('header-sub').innerText = langData[lang].headerSub;
+            document.getElementById('hero-desc').innerText = langData[lang].heroDesc;
+            document.getElementById('about-title').innerText = langData[lang].aboutTitle;
+            document.getElementById('about-body').innerHTML = langData[lang].aboutBody;
+            document.getElementById('contact-title').innerText = langData[lang].contactTitle;
+            document.getElementById('contact-desc').innerText = langData[lang].contactDesc;
+            document.getElementById('footer-dept').innerText = langData[lang].footerDept;
+            document.getElementById('footer-addr').innerText = langData[lang].footerAddr;
+        }
+
+        function showSection(sectionId) {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('about').style.display = 'none';
+            document.getElementById('contact').style.display = 'none';
+            document.getElementById(sectionId).style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
